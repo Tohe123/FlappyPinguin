@@ -8,10 +8,13 @@ Ein kleines Browserspiel: Ein Pinguin mit rotem Schal fliegt durch die Lücken z
 
 **Steuerung:** Tippen, Mausklick, Leertaste oder Pfeil nach oben.
 
+**Musik:** Startet mit dem ersten Tippen. Der Notenknopf oben rechts oder die Taste `M` schaltet sie an und aus.
+
 - Jede durchflogene Lücke bringt 1 Punkt.
 - Ein Fisch in der Lücke bringt 2 Extrapunkte.
 - Mit steigender Punktzahl wird das Spiel schneller und die Lücken enger.
-- Der Rekord wird im Browser gespeichert.
+- Der Rekord und die Musik-Einstellung werden im Browser gespeichert.
+- Die Hintergrundmusik wird live im Browser erzeugt und wird mit dem Spieltempo schneller.
 
 ## Online spielen mit GitHub Pages
 
